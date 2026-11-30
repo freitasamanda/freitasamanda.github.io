@@ -10,6 +10,7 @@ const FILTERS: { id: ProjectCategory; label: string }[] = [
   { id: 'all', label: 'Todos' },
   { id: 'machine-learning', label: 'Machine Learning' },
   { id: 'academia', label: 'Ciência Política' },
+  { id: 'comunidade', label: 'Divulgação Científica' },
 ];
 
 export function PortfolioSection() {
@@ -105,7 +106,9 @@ export function PortfolioSection() {
                   type="button"
                   onClick={() => handleCardClick(project)}
                   aria-label={`Ver detalhes do projeto ${project.title}`}
-                  className="relative block aspect-[16/10] w-full overflow-hidden bg-[#E5E4DA] text-left cursor-pointer"
+                  className={`relative block aspect-[16/10] w-full overflow-hidden text-left cursor-pointer ${
+                    project.imageFit === 'contain' ? 'bg-[#F6F6F6]' : 'bg-[#E5E4DA]'
+                  }`}
                 >
                   {!imgFailed ? (
                     <img
@@ -115,7 +118,9 @@ export function PortfolioSection() {
                       onError={() =>
                         setFailedImages((prev) => ({ ...prev, [project.id]: true }))
                       }
-                      className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                      className={`h-full w-full transition-transform duration-500 ease-out group-hover:scale-105 ${
+                        project.imageFit === 'contain' ? 'object-contain p-4' : 'object-cover'
+                      }`}
                     />
                   ) : (
                     <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#D65E33]/20 to-[#E5E4DA] p-6 text-center">
@@ -219,13 +224,19 @@ export function PortfolioSection() {
             onClick={(e) => e.stopPropagation()}
           >
             {/* Top image frame */}
-            <div className="relative aspect-[16/8.5] w-full overflow-hidden bg-[#E5E4DA]">
+            <div
+              className={`relative aspect-[16/8.5] w-full overflow-hidden ${
+                selectedProject.imageFit === 'contain' ? 'bg-[#F6F6F6]' : 'bg-[#E5E4DA]'
+              }`}
+            >
               {!failedImages[selectedProject.id] ? (
                 <img
                   src={selectedProject.image}
                   alt={selectedProject.imageAlt}
                   referrerPolicy="no-referrer"
-                  className="h-full w-full object-cover"
+                  className={`h-full w-full ${
+                    selectedProject.imageFit === 'contain' ? 'object-contain p-6' : 'object-cover'
+                  }`}
                 />
               ) : (
                 <div className="flex h-full w-full items-center justify-center bg-[#D65E33]/15">

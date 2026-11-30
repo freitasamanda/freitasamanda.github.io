@@ -1,4 +1,4 @@
-export type ProjectCategory = 'all' | 'machine-learning' | 'academia';
+export type ProjectCategory = 'all' | 'machine-learning' | 'academia' | 'comunidade';
 
 export interface ProjectHighlight {
   label: string;
@@ -18,6 +18,7 @@ export interface PortfolioProject {
   tags: string[];
   image: string;
   imageAlt: string;
+  imageFit?: 'cover' | 'contain';
   href?: string;
   actionLabel: string;
   isPublicationsCard?: boolean;
@@ -191,6 +192,26 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     href: 'https://freitasamanda.github.io/producao-intelectual.html',
     actionLabel: 'Explorar publicações',
     isPublicationsCard: true,
+  },
+  {
+    id: 'enciclopedia-materna',
+    title: 'Enciclopédia Materna',
+    shortTitle: 'Enciclopédia Materna',
+    category: 'comunidade',
+    categoryLabel: 'Divulgação Científica · Comunidade',
+    year: '2021 – Presente',
+    summary:
+      'Projeto colaborativo com comunidades de mães no puerpério para curadoria de referências científicas sobre infância e maternidade. Blog construído no GitHub Pages com Jekyll.',
+    description: [
+      'Projeto colaborativo com comunidades de mães no puerpério para curadoria de referências científicas sobre infância e maternidade. Blog construído no GitHub Pages com Jekyll.',
+      'O projeto Enciclopédia Materna é resultado de um esforço para compilar referências com embasamento científico e atualizadas sobre maternidade de uma perspectiva feminista. As informações vêm, em sua maioria, de órgãos nacionais e internacionais, artigos científicos e trabalho de ativistas de amamentação e maternidade.',
+    ],
+    tags: ['GitHub Pages', 'Jekyll', 'Curadoria Científica', 'Comunidade'],
+    image: '/assets/portfolio/enciclopedia_materna.jpg',
+    imageAlt: 'Logo do projeto Enciclopédia Materna — Referências para uma maternidade empoderada',
+    imageFit: 'contain',
+    href: 'https://freitasamanda.github.io/enciclopediamaterna/',
+    actionLabel: 'Abrir projeto',
   },
 ];
 
