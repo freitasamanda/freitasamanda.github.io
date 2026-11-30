@@ -9,6 +9,7 @@ import {
 const FILTERS: { id: ProjectCategory; label: string }[] = [
   { id: 'all', label: 'Todos' },
   { id: 'machine-learning', label: 'Machine Learning' },
+  { id: 'design', label: 'Design & UI/UX' },
   { id: 'academia', label: 'Ciência Política' },
   { id: 'comunidade', label: 'Divulgação Científica' },
 ];
@@ -60,7 +61,7 @@ export function PortfolioSection() {
           <div
             role="tablist"
             aria-label="Filtrar projetos por área"
-            className="inline-flex items-center gap-1 self-start rounded-full border border-[#D8D6CC] bg-[#F7F7F2] p-1 md:self-auto"
+            className="inline-flex flex-wrap items-center gap-1 self-start rounded-2xl border border-[#D8D6CC] bg-[#F7F7F2] p-1 sm:rounded-full md:self-auto"
           >
             {FILTERS.map((f) => {
               const isActive = activeFilter === f.id;
@@ -297,7 +298,7 @@ export function PortfolioSection() {
                   {selectedProject.tags.join(' · ')}
                 </p>
 
-                <div className="flex items-center gap-3 shrink-0">
+                <div className="flex flex-wrap items-center gap-3 shrink-0">
                   {selectedProject.isPublicationsCard ? (
                     <a
                       href="#publications"
@@ -308,17 +309,30 @@ export function PortfolioSection() {
                       <ArrowUpRight className="h-4 w-4" />
                     </a>
                   ) : (
-                    selectedProject.href && (
-                      <a
-                        href={selectedProject.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#B44822] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#1E1B18] whitespace-nowrap"
-                      >
-                        <span>{selectedProject.actionLabel}</span>
-                        <ArrowUpRight className="h-4 w-4" />
-                      </a>
-                    )
+                    <>
+                      {selectedProject.secondaryHref && selectedProject.secondaryActionLabel && (
+                        <a
+                          href={selectedProject.secondaryHref}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#1E1B18]/25 bg-transparent px-5 py-2.5 text-sm font-medium text-[#1E1B18] transition-colors hover:border-[#1E1B18] hover:bg-[#EEEEE6] whitespace-nowrap"
+                        >
+                          <span>{selectedProject.secondaryActionLabel}</span>
+                          <ArrowUpRight className="h-4 w-4" />
+                        </a>
+                      )}
+                      {selectedProject.href && (
+                        <a
+                          href={selectedProject.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#B44822] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#1E1B18] whitespace-nowrap"
+                        >
+                          <span>{selectedProject.actionLabel}</span>
+                          <ArrowUpRight className="h-4 w-4" />
+                        </a>
+                      )}
+                    </>
                   )}
                 </div>
               </div>

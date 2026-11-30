@@ -1,4 +1,4 @@
-export type ProjectCategory = 'all' | 'machine-learning' | 'academia' | 'comunidade';
+export type ProjectCategory = 'all' | 'machine-learning' | 'design' | 'academia' | 'comunidade';
 
 export interface ProjectHighlight {
   label: string;
@@ -21,6 +21,8 @@ export interface PortfolioProject {
   imageFit?: 'cover' | 'contain';
   href?: string;
   actionLabel: string;
+  secondaryHref?: string;
+  secondaryActionLabel?: string;
   isPublicationsCard?: boolean;
 }
 
@@ -89,6 +91,44 @@ export const HERO_HIGHLIGHTS = [
 ];
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
+  {
+    id: 'espectro-adulto',
+    title: 'Espectro Adulto',
+    shortTitle: 'Espectro Adulto',
+    category: 'design',
+    categoryLabel: 'UI/UX · Identidade Visual · Storytelling',
+    year: '2026',
+    summary:
+      'UI/UX, identidade visual e storytelling de um aplicativo colaborativo para comunidades de adultos neurodivergentes, com foco em auto-regulação e micro-passos.',
+    description: [
+      'Desenvolvido colaborativamente com meu marido via Google AI Studio focado em uma solução para comunidades de adultos neurodivergentes. O aplicativo tem funcionalidades que vão desde ajuda para auto-regulação em momentos de crise até um ajudante que desmembra tarefas complexas em micro-passos.',
+      'O app está disponível para download no Android e iOS e também pode ser acessado diretamente pelo webapp.',
+    ],
+    highlights: [
+      {
+        label: 'UI/UX & Acessibilidade Cognitiva',
+        detail:
+          'Interface pensada para reduzir sobrecarga sensorial e oferecer fluxos claros de apoio em momentos de crise.',
+      },
+      {
+        label: 'Identidade Visual & Storytelling',
+        detail:
+          'Construção de linguagem visual acolhedora e narrativa centrada na rotina e autonomia de adultos neurodivergentes.',
+      },
+      {
+        label: 'Auto-regulação & Micro-passos',
+        detail:
+          'Ferramentas práticas para acolhimento imediato em crises e decomposição de tarefas complexas em micro-passos.',
+      },
+    ],
+    tags: ['UI/UX Design', 'Identidade Visual', 'Storytelling', 'Google AI Studio'],
+    image: '/assets/portfolio/espectro_adulto.svg',
+    imageAlt: 'Interface e identidade visual do aplicativo Espectro Adulto',
+    href: 'https://espectro-adulto.ai.studio',
+    actionLabel: 'Abrir webapp',
+    secondaryHref: 'https://betadrop.app/i/espectromj3',
+    secondaryActionLabel: 'Baixar app (Android/iOS)',
+  },
   {
     id: 'rendimento-academico',
     title: 'Rendimento Acadêmico e Inclusão',
