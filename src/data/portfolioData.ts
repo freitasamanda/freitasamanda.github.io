@@ -79,6 +79,10 @@ export const HERO_HIGHLIGHTS = [
     label: 'Certified — Generative AI Leader (2026)',
   },
   {
+    value: 'MBA USP',
+    label: 'Data Science, IA e Analytics — Esalq (prev. mai/2028)',
+  },
+  {
     value: 'ABCP',
     label: 'Prêmio Mário Fuks — Comportamento Político',
   },
@@ -336,6 +340,14 @@ export const WORK_EXPERIENCE: ExperienceItem[] = [
 ];
 
 export const EDUCATION_AND_CERTS: ExperienceItem[] = [
+  {
+    role: 'MBA em Data Science, Artificial Intelligence e Analytics',
+    period: 'Nov 2026 – Mai 2028 (prev.)',
+    company: 'MBA USP/Esalq',
+    companyHref: 'https://mbauspesalq.com/cursos/mba-em-data-science-e-analytics',
+    description:
+      'Formação voltada para desenvolvimento de hard skills e soft skills para trabalho com dados reais, desenvolvimento de pensamento crítico, aplicação de técnicas de Machine Learning, criar soluções inovadoras para desafios de negócios reais e implementar tecnologias de fronteira com inteligência artificial.',
+  },
   {
     role: 'Google AI Certified — Generative AI Leader',
     period: '2026',

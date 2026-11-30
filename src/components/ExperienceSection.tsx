@@ -95,7 +95,7 @@ function ExperienceList({ items }: { items: ExperienceItem[] }) {
 export function ExperienceSection() {
   return (
     <section
-      id="experience"
+      id="work-education"
       aria-labelledby="experience-title"
       className="border-t border-[#D8D6CC] py-20 lg:py-28"
     >

@@ -87,7 +87,7 @@ export function HeroSection() {
 
         {/* Full-width editorial credentials strip below hero split */}
         <div className="mt-16 border-t border-[#D8D6CC] pt-8 sm:mt-20">
-          <dl className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <dl className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-5">
             {HERO_HIGHLIGHTS.map((item) => (
               <div key={item.value} className="group">
                 <dt className="font-display text-2xl font-bold tracking-tight text-[#1E1B18] tabular-nums transition-colors duration-200 group-hover:text-[#B44822]">

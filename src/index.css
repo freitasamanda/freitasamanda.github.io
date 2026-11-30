@@ -20,6 +20,7 @@
     font-family: var(--font-sans);
     background-color: var(--color-canvas);
     color: var(--color-ink);
+    scroll-behavior: smooth;
     scroll-padding-top: 5.5rem;
   }
 
