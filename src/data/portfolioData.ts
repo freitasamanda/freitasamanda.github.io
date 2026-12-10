@@ -74,7 +74,7 @@ export const HERO_HIGHLIGHTS = [
   },
   {
     value: '6M+',
-    label: 'Tweets coletados e analisados no Mestrado (USP)',
+    label: 'tweets coletados e analisados com Python e R no Mestrado (USP)',
   },
   {
     value: 'Google AI',
@@ -85,8 +85,8 @@ export const HERO_HIGHLIGHTS = [
     label: 'Data Science, IA e Analytics — Esalq (prev. mai/2028)',
   },
   {
-    value: 'ABCP',
-    label: 'Prêmio Mário Fuks — Comportamento Político',
+    value: 'Prêmio de Comportamento Político',
+    label: 'Associação Brasileira de Comportamento Político (ABCP), prêmio Mário Fuks de melhor pôster.',
   },
 ];
 
@@ -375,7 +375,7 @@ export const WORK_EXPERIENCE: ExperienceItem[] = [
       { label: 'Clio Operária', href: 'https://www.instagram.com/cliooperaria/' },
       { label: 'Lavra Palavra', href: 'https://lavrapalavra.com' },
       { label: 'Ubuntu Diário', href: 'https://www.instagram.com/ubuntudiario/' },
-      { label: 'Enciclopédia Materna', href: 'https://www.enciclopediamaterna.com.br' },
+      { label: 'Enciclopédia Materna', href: 'https://freitasamanda.github.io/enciclopediamaterna/' },
     ],
   },
 ];
@@ -416,6 +416,10 @@ export const EDUCATION_AND_CERTS: ExperienceItem[] = [
       'Monografia: Nova Política? O impacto eleitoral das novas tecnologias de informação e comunicação. Prêmio Mário Fuks de Comportamento Político e Opinião Pública — ABCP.',
     certificateLinks: [
       {
+        label: 'Diploma da Graduação',
+        href: `${SITE_BASE_URL}/files/certificates/Diploma da Graduação - Amanda Freitas.pdf`,
+      },
+      {
         label: 'Certificado ABCP',
         href: `${SITE_BASE_URL}/files/certificates/Prêmio_ABCP_2021.jpg`,
       },
@@ -442,19 +446,23 @@ export const EDUCATION_AND_CERTS: ExperienceItem[] = [
     role: 'Outros Cursos & Certificados',
     period: '2020 – 2023',
     description:
-      'Survey Methods for Social Sciences — USP Summer School (2023); Introdução à Programação e Web Development — Minas Programam; Análise de Redes com SocNetV e Gephi — CEBRAP.Lab; Ciência de Dados em R e Python — Udemy (2020, 50h); R e Ciência de Dados para Ciência Política — USP (2022, 64h); Web Scraping com Python e R — UFPA (2021).',
+      'Google Launchpad for Women - Generative AI Leader; Inteligência e Pesquisa de Mercado — Programa FGV Educação Executiva; Survey Methods for Social Sciences — USP Summer School (2023); Introdução à Programação e Web Development — Minas Programam; Análise de Redes com SocNetV e Gephi — CEBRAP.Lab; Ciência de Dados em R e Python — Udemy (2020, 50h); R e Ciência de Dados para Ciência Política — USP (2022, 64h); Web Scraping com Python e R — UFPA (2021).',
     certificateLinks: [
+      {
+        label: 'Google Launchpad for Women',
+        href: `${SITE_BASE_URL}/files/certificates/google_launchpad_women.pdf`,
+      },
+      {
+        label: 'FGV Educação Executiva',
+        href: `${SITE_BASE_URL}/files/certificates/intel_mercado_FGV.pdf`,
+      },
       {
         label: 'USP Summer School',
         href: `${SITE_BASE_URL}/files/certificates/summer_school_amanda.pdf`,
       },
       {
         label: 'CEBRAP.Lab',
-        href: `${SITE_BASE_URL}/files/certificates/Curso_CEBRAPLAB_2021.pdf`,
-      },
-      {
-        label: 'Minas Programam',
-        href: 'https://minasprogramam.com/',
+        href: `${SITE_BASE_URL}/files/certificates/cebrap_lab.png`,
       },
     ],
   },
