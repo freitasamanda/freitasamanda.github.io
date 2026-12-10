@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#EEEEE6" stroke="#D8D6CC" stroke-width="2" />
+  <text
+    x="32"
+    y="40"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-weight="700"
+    font-size="22"
+    letter-spacing="-0.5"
+    fill="#1E1B18"
+  >AFC<tspan fill="#D65E33">.</tspan></text>
+</svg>
