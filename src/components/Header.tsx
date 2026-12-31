@@ -6,10 +6,10 @@ interface HeaderProps {
 }
 
 const NAV_ITEMS = [
-  { id: 'portfolio', label: 'Portfolio', href: '#portfolio' },
   { id: 'about', label: 'Sobre Mim', href: '#about' },
   { id: 'work-education', label: 'Work & Education', href: '#work-education' },
   { id: 'publications', label: 'Publicações', href: '#publications' },
+  { id: 'portfolio', label: 'Portfolio', href: '#portfolio' },
 ];
 
 export function Header({ activeSection }: HeaderProps) {

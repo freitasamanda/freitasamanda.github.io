@@ -7,7 +7,7 @@ import { HeroSection } from './components/HeroSection';
 import { PortfolioSection } from './components/PortfolioSection';
 import { PublicationsSection } from './components/PublicationsSection';
 
-const TRACKED_SECTIONS = ['home', 'portfolio', 'about', 'work-education', 'publications', 'contact'];
+const TRACKED_SECTIONS = ['home', 'about', 'work-education', 'publications', 'portfolio', 'contact'];
 
 export default function App() {
   const [activeSection, setActiveSection] = useState('home');
@@ -44,10 +44,10 @@ export default function App() {
       <Header activeSection={activeSection} />
       <main>
         <HeroSection />
-        <PortfolioSection />
         <AboutSection />
         <ExperienceSection />
         <PublicationsSection />
+        <PortfolioSection />
       </main>
       <ContactFooter />
     </div>
